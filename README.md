@@ -7,7 +7,7 @@ I am a Computer Science & Technology student with hands-on experience in Machine
 ## 🔹 About Me
 
 * 🎓 B.Tech in Computer Science & Engineering
-* 💼 AI & ML Intern
+* 💼 Data Science & AI Intern
 * 🤖 Passionate about Artificial Intelligence, Machine Learning, Data Science & Generative AI
 * 🌱 Currently exploring LLMs, Agentic AI, RAG Systems and MLOps
 * 📍 Open to AI/ML Engineer, Data Scientist and Generative AI opportunities
